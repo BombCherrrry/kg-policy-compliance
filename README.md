@@ -34,6 +34,7 @@ KG_policy_project/
 │
 ├── policy_demo.db              — база данных SQLite
 └── README.md                   — этот файл
+└── report.html                 — итоговый отчёт
 ```
 
 ---
